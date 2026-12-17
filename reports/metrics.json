@@ -1,0 +1,145 @@
+{
+  "fps": 25,
+  "first_scored_frame": 30,
+  "clip_seconds": 25.2,
+  "tracking": {
+    "0.005": {
+      "single": {
+        "trials": 10,
+        "id_switches": 0,
+        "failures": 0,
+        "failed_trials": 0,
+        "occluded_frames": 0
+      },
+      "overlap": {
+        "trials": 10,
+        "id_switches": 20,
+        "failures": 0,
+        "failed_trials": 0,
+        "occluded_frames": 31
+      },
+      "stop": {
+        "trials": 5,
+        "id_switches": 5,
+        "failures": 5,
+        "failed_trials": 5,
+        "occluded_frames": 0
+      },
+      "light": {
+        "trials": 5,
+        "id_switches": 3,
+        "failures": 1,
+        "failed_trials": 1,
+        "occluded_frames": 0
+      }
+    },
+    "0.02": {
+      "single": {
+        "trials": 10,
+        "id_switches": 0,
+        "failures": 0,
+        "failed_trials": 0,
+        "occluded_frames": 0
+      },
+      "overlap": {
+        "trials": 10,
+        "id_switches": 20,
+        "failures": 0,
+        "failed_trials": 0,
+        "occluded_frames": 31
+      },
+      "stop": {
+        "trials": 5,
+        "id_switches": 5,
+        "failures": 5,
+        "failed_trials": 5,
+        "occluded_frames": 0
+      },
+      "light": {
+        "trials": 5,
+        "id_switches": 4,
+        "failures": 0,
+        "failed_trials": 0,
+        "occluded_frames": 0
+      }
+    },
+    "0.08": {
+      "single": {
+        "trials": 10,
+        "id_switches": 0,
+        "failures": 10,
+        "failed_trials": 10,
+        "occluded_frames": 0
+      },
+      "overlap": {
+        "trials": 10,
+        "id_switches": 0,
+        "failures": 30,
+        "failed_trials": 10,
+        "occluded_frames": 31
+      },
+      "stop": {
+        "trials": 5,
+        "id_switches": 0,
+        "failures": 7,
+        "failed_trials": 5,
+        "occluded_frames": 0
+      },
+      "light": {
+        "trials": 5,
+        "id_switches": 0,
+        "failures": 8,
+        "failed_trials": 4,
+        "occluded_frames": 0
+      }
+    }
+  },
+  "orb": [
+    {
+      "condition": "front",
+      "reference_features": 506,
+      "ratio_matches": 296,
+      "inliers": 291,
+      "inlier_rate": 0.575098814229249,
+      "detected": true
+    },
+    {
+      "condition": "rotate30",
+      "reference_features": 506,
+      "ratio_matches": 250,
+      "inliers": 245,
+      "inlier_rate": 0.4841897233201581,
+      "detected": true
+    },
+    {
+      "condition": "rotate60",
+      "reference_features": 506,
+      "ratio_matches": 246,
+      "inliers": 241,
+      "inlier_rate": 0.4762845849802372,
+      "detected": true
+    },
+    {
+      "condition": "occlude30",
+      "reference_features": 506,
+      "ratio_matches": 192,
+      "inliers": 186,
+      "inlier_rate": 0.3675889328063241,
+      "detected": true
+    },
+    {
+      "condition": "occlude50",
+      "reference_features": 506,
+      "ratio_matches": 85,
+      "inliers": 73,
+      "inlier_rate": 0.1442687747035573,
+      "detected": true
+    }
+  ],
+  "overlap_tight_gate": {
+    "distance_pixels": 12,
+    "trials": 10,
+    "id_switches": 30,
+    "failures": 0
+  }
+}
